@@ -1,0 +1,5 @@
+{
+  "name": "AI Product Shoot",
+  "description": "Create stunning product photoshoots. Upload a product image, a person's image, and describe the scene. AI will generate a realistic image of the person using the product.",
+  "requestFramePermissions": []
+}
